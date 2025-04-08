@@ -5,3 +5,4 @@ Hello. Here's a list of the sources that got thoroughly examined by me, the crea
 - [Alexander Simoes on Twitter](https://x.com/ximoes)
 - [niklbird on Twitter](https://x.com/niklbird)
 - [Lauren Prosser on Twitter](https://x.com/LProsser15)
+- [WordleMonde on Twitter](https://x.com/WordleMonde)
