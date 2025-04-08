@@ -1,0 +1,2 @@
+A list of links I'm not sure whether it is fitting for the index, but it is related to Wordle and its variants.
+- [Wordle Archive made by Devang Thakkar](https://web.archive.org/web/20220110022924/https://www.devangthakkar.com/wordle_archive/)
