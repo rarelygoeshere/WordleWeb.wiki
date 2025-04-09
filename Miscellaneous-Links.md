@@ -3,3 +3,4 @@ A list of links I'm not sure whether it is fitting for the index, but it is rela
 - [Wordle Archive made by Devang Thakkar](https://web.archive.org/web/20220110022924/https://www.devangthakkar.com/wordle_archive/)
 - https://minorninth.github.io/accessible-wordle/
 - [Prayerdle blog](https://graceupongrace.org.uk/praying-prayerdle/)
+- [Wordle Today](https://wordletoday.cc/) Wordle Solver
