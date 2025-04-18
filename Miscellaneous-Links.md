@@ -4,3 +4,4 @@ A list of links I'm not sure whether it is fitting for the index, but it is rela
 - https://minorninth.github.io/accessible-wordle/
 - [Prayerdle blog](https://graceupongrace.org.uk/praying-prayerdle/)
 - [Wordle Today](https://wordletoday.cc/) Wordle Solver
+- [thesam73's Wordle Clone](https://github.com/thesam73/wordle) A clone of the popular game Wordle made using React, Typescript, and Tailwind 
