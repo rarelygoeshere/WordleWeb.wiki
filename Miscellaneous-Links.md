@@ -6,3 +6,4 @@ A list of links I'm not sure whether it is fitting for the index, but it is rela
 - [Wordle Today](https://wordletoday.cc/) Wordle Solver
 - [thesam73's Wordle Clone](https://github.com/thesam73/wordle) A clone of the popular game Wordle made using React, Typescript, and Tailwind
 - [Heardlify](https://heardlify.app/) Dead Heardle Variant that turns any Spotify playlist into a guessing game. Made by [thowland1](https://www.reddit.com/user/thowland1/) / [Reddit Source Post](https://www.reddit.com/r/Heardle/comments/x1bxoo/heardlify_turns_any_spotify_playlist_into_a/)
+- [Genshin Impact Heardle](https://genshindle.glitch.me/)/[Reddit Release post](https://www.reddit.com/r/Genshin_Impact/comments/zorrzd/i_created_a_genshin_heardle_using_the_game_ost/) A Dead Genshin Heardle using the game OST. Made by [wanderingthought16](https://www.reddit.com/user/wanderingthought16/)
