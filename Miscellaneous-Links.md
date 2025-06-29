@@ -4,4 +4,5 @@ A list of links I'm not sure whether it is fitting for the index, but it is rela
 - https://minorninth.github.io/accessible-wordle/
 - [Prayerdle blog](https://graceupongrace.org.uk/praying-prayerdle/)
 - [Wordle Today](https://wordletoday.cc/) Wordle Solver
-- [thesam73's Wordle Clone](https://github.com/thesam73/wordle) A clone of the popular game Wordle made using React, Typescript, and Tailwind 
+- [thesam73's Wordle Clone](https://github.com/thesam73/wordle) A clone of the popular game Wordle made using React, Typescript, and Tailwind
+- [Heardlify](https://heardlify.app/) Dead Heardle Variant that turns any Spotify playlist into a guessing game. Made by [thowland1](https://www.reddit.com/user/thowland1/)/[Reddit Source Post](https://www.reddit.com/user/thowland1/)](https://www.reddit.com/r/Heardle/comments/x1bxoo/heardlify_turns_any_spotify_playlist_into_a/)
